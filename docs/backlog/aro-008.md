@@ -1,5 +1,5 @@
 ---
-status: In Progress
+status: Superseded (2026-12-22)
 priority: Low
 component: "`CLAUDE.md` (new)"
 ---
@@ -21,3 +21,9 @@ this repository has none, so a session that starts here does not load the rules 
 - [ ] `CLAUDE.md` holds the one line `@AGENTS.md`; the rules stay in `AGENTS.md` alone
 - [ ] A new session in this repository can name the gate or the test command from the rules
       without opening a file
+
+## Scope decisions
+
+- **Not built** (maintainer, 2026-12-22): Claude Code loads `AGENTS.md` by itself when a project
+  has no `CLAUDE.md`. Checked with version 2.1.352: a session started in a role without
+  `CLAUDE.md` named the gate from the rules.
