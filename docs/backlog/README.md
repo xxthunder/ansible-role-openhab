@@ -9,6 +9,7 @@
 ## Table of Contents
 
 ### Open
+- [ARO-008 — Claude Code loads the rules when a session starts here](aro-008.md)
 - [ARO-006 — Keep the permission tasks stable against openHAB's own writes](aro-006.md)
 - [ARO-005 — Settle the tagging and release policy](aro-005.md)
 
@@ -23,7 +24,7 @@
 
 ## Notes
 
-- **ID prefix: `ARO-`** (ansible-role-openhab). One file per item at
+- **ID prefix**: `ARO` (ansible-role-openhab). One file per item at
   `docs/backlog/aro-###.md`, lowercase; substories take a letter suffix
   (`aro-002a.md`). Enforced on every commit by `.githooks/commit-msg`.
 - **This backlog owns role internals.** The consuming project tracks only what
