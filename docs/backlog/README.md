@@ -9,11 +9,11 @@
 ## Table of Contents
 
 ### Open
-- [ARO-008 — Claude Code loads the rules when a session starts here](aro-008.md)
 - [ARO-006 — Keep the permission tasks stable against openHAB's own writes](aro-006.md)
 - [ARO-005 — Settle the tagging and release policy](aro-005.md)
 
 ### In Progress
+- [ARO-008 — Claude Code loads the rules when a session starts here](aro-008.md)
 
 ### Done
 - [ARO-007 — Keep what the operator creates in `conf/` and `userdata/` writable across container restarts](aro-007.md)

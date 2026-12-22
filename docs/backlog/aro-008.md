@@ -1,5 +1,5 @@
 ---
-status: Open
+status: In Progress
 priority: Low
 component: "`CLAUDE.md` (new)"
 ---
